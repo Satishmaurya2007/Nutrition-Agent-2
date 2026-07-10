@@ -1,0 +1,19 @@
+# ============================================================
+#  Nutrition Agent — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ============================================================
+
+# --- Web Framework ---
+flask>=3.0.3
+flask-session>=0.8.0
+
+# --- IBM Watsonx.ai SDK ---
+ibm-watsonx-ai>=1.1.2
+ibm-cloud-sdk-core>=3.21.0
+
+# --- Environment & Config ---
+python-dotenv>=1.0.1
+
+# --- Build / Runtime ---
+setuptools>=75.0
+gunicorn>=22.0.0
